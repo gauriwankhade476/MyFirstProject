@@ -2,13 +2,13 @@ function playSong(mood) {
   const player = document.getElementById("player");
 
   if (mood === "happy") {
-    player.src = "songs/happy.mp3";
+    player.src = "happy.mp3";
   } 
   else if (mood === "sad") {
-    player.src = "songs/sad.mp3";
+    player.src = "sad.mp3";
   } 
   else if (mood === "romantic") {
-    player.src = "songs/romantic.mp3";
+    player.src = "romantic.mp3";
   }
 
   player.play();
